@@ -1,6 +1,8 @@
 {
-  "version": "1.0.3",
-  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.3.zip",
-  "notes": "Roligere knapper og kontroller, riktig temperaturvisning, prøv på forfra/fra siden/bakfra",
-  "minNative": "1.0.0"
+  "version": "1.0.4",
+  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.4.zip",
+  "notes": "Automatisk oppdatering i bakgrunnen, og fiks av nedlastingsfeilen",
+  "minNative": "1.0.0",
+  "checksum": "5101a519952c68c45f53bad638f4eeb8395a33a4d4560b56aef0446030c318c2",
+  "bytes": 7216296
 }
