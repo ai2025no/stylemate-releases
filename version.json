@@ -1,8 +1,8 @@
 {
-  "version": "1.0.4",
-  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.4.zip",
-  "notes": "Automatisk oppdatering i bakgrunnen, og fiks av nedlastingsfeilen",
+  "version": "1.0.5",
+  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.5.zip",
+  "notes": "Ny Split-skjerm: bla overdel og underdel hver for seg, dobbelttrykk for aa laase. Sidepanel fra hoeyre kant.",
   "minNative": "1.0.0",
-  "checksum": "5101a519952c68c45f53bad638f4eeb8395a33a4d4560b56aef0446030c318c2",
-  "bytes": 7216296
+  "checksum": "bb1f6d6768b8fa3128e7cd0f566e3a39fa1d933843f06f6ee77322ceae583c19",
+  "bytes": 7218283
 }
