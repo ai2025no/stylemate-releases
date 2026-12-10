@@ -1,8 +1,8 @@
 {
-  "version": "1.0.6",
-  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.6.zip",
-  "notes": "Kombiner-modus i Studio med sveip, ryddigere garderobekort, fikset sveip over plaggbilder",
+  "version": "1.0.7",
+  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.7.zip",
+  "notes": "Forbedringer og rettelser.",
   "minNative": "1.0.0",
-  "checksum": "eb52e2e621d912d3c2fb84e8c35bf09bf24195745c96ad97c8f42473baef8629",
-  "bytes": 7218399
+  "checksum": "c0c46f51fa344170a5dd616a3a07c252ffbc3127a327ae0ba34ef185c9cb345f",
+  "bytes": 7218812
 }
