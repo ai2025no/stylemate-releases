@@ -1,8 +1,8 @@
 {
-  "version": "1.0.8",
-  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.8.zip",
+  "version": "1.0.9",
+  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.9.zip",
   "notes": "Forbedringer og rettelser.",
   "minNative": "1.0.0",
-  "checksum": "aef255c8cf83b4aa5b4b6774985614b7a3ac487e472f3425cf1d79c25bf2a339",
-  "bytes": 7218844
+  "checksum": "a68b1f3d0cf4af20c1171926ee4faab3e9a24a38ab45dfb294e7aee92d5b06a2",
+  "bytes": 7219223
 }
