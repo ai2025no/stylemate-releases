@@ -1,8 +1,8 @@
 {
-  "version": "1.0.5",
-  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.5.zip",
-  "notes": "Ny Split-skjerm: bla overdel og underdel hver for seg, dobbelttrykk for aa laase. Sidepanel fra hoeyre kant.",
+  "version": "1.0.6",
+  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.6.zip",
+  "notes": "Kombiner-modus i Studio med sveip, ryddigere garderobekort, fikset sveip over plaggbilder",
   "minNative": "1.0.0",
-  "checksum": "bb1f6d6768b8fa3128e7cd0f566e3a39fa1d933843f06f6ee77322ceae583c19",
-  "bytes": 7218283
+  "checksum": "eb52e2e621d912d3c2fb84e8c35bf09bf24195745c96ad97c8f42473baef8629",
+  "bytes": 7218399
 }
