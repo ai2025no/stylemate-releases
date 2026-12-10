@@ -1,8 +1,8 @@
 {
-  "version": "1.0.9",
-  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.9.zip",
-  "notes": "Forbedringer og rettelser.",
+  "version": "1.0.10",
+  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.10.zip",
+  "notes": "Hold inne for å slette, angre som faktisk gir alt tilbake, nye ikoner og knapper.",
   "minNative": "1.0.0",
-  "checksum": "a68b1f3d0cf4af20c1171926ee4faab3e9a24a38ab45dfb294e7aee92d5b06a2",
-  "bytes": 7219223
+  "checksum": "0599ad8622327b02ec69fc738e23553627df77d3d502e9009e29bf0dba10e5b7",
+  "bytes": 7227718
 }
