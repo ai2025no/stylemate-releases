@@ -1,8 +1,8 @@
 {
-  "version": "1.0.10",
-  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.10.zip",
-  "notes": "Hold inne for å slette, angre som faktisk gir alt tilbake, nye ikoner og knapper.",
+  "version": "1.0.11",
+  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.11.zip",
+  "notes": "Lommer du drar ut fra kanten: filtre i Garderoben, sidepanel i Studio.",
   "minNative": "1.0.0",
-  "checksum": "0599ad8622327b02ec69fc738e23553627df77d3d502e9009e29bf0dba10e5b7",
-  "bytes": 7227718
+  "checksum": "b1aa1dd37876e1104437e15b77d237d76a9a53da933932b86b9cb9ba1db32971",
+  "bytes": 7229187
 }
