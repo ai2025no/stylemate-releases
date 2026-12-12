@@ -1,8 +1,8 @@
 {
-  "version": "1.0.11",
-  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.11.zip",
-  "notes": "Lommer du drar ut fra kanten: filtre i Garderoben, sidepanel i Studio.",
+  "version": "1.0.12",
+  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.12.zip",
+  "notes": "Velg stil — Minimalistisk, Klassisk, Avslappet, Skarp, Rått eller Mykt — så følger forslagene den.",
   "minNative": "1.0.0",
-  "checksum": "b1aa1dd37876e1104437e15b77d237d76a9a53da933932b86b9cb9ba1db32971",
-  "bytes": 7229187
+  "checksum": "afec33454d78fc1659cc458c394334dcf079f49f3dc790122403666662afe2ee",
+  "bytes": 7231347
 }
