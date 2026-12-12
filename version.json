@@ -1,8 +1,8 @@
 {
-  "version": "1.0.12",
-  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.12.zip",
-  "notes": "Velg stil — Minimalistisk, Klassisk, Avslappet, Skarp, Rått eller Mykt — så følger forslagene den.",
+  "version": "1.0.13",
+  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.13.zip",
+  "notes": "Hold inne på plagg for å bytte eller ta av. Sveip mellom alternativer for dagen. Live match når du planlegger. Humør og dagens oppsett i lommen på forsiden.",
   "minNative": "1.0.0",
-  "checksum": "afec33454d78fc1659cc458c394334dcf079f49f3dc790122403666662afe2ee",
-  "bytes": 7231347
+  "checksum": "1d0d6bea1159aa6c34d3a80f376ef0e4e3023e4ca66b7924a84909d2de175ac1",
+  "bytes": 7240547
 }
