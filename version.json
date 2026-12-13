@@ -1,8 +1,8 @@
 {
-  "version": "1.0.13",
-  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.13.zip",
-  "notes": "Hold inne på plagg for å bytte eller ta av. Sveip mellom alternativer for dagen. Live match når du planlegger. Humør og dagens oppsett i lommen på forsiden.",
+  "version": "1.0.14",
+  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.14.zip",
+  "notes": "Hold-inne-menyen blir stående. Match og stil på hvert plagg før du tar det på. Lommer på alle sider. Nye ikoner.",
   "minNative": "1.0.0",
-  "checksum": "1d0d6bea1159aa6c34d3a80f376ef0e4e3023e4ca66b7924a84909d2de175ac1",
-  "bytes": 7240547
+  "checksum": "ad655fd499288b9e1582ac062900050e1150056a393164f9a8846b07b33acdf7",
+  "bytes": 7242648
 }
