@@ -1,8 +1,8 @@
 {
-  "version": "1.0.15",
-  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.15.zip",
-  "notes": "Sveip sideveis for antrekk, luker på venstre side, ryddigere forside og Innsikt",
+  "version": "1.0.16",
+  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.16.zip",
+  "notes": "Skuffer lukkes med sveip, trykk utenfor og tilbake-knappen. Velg plagg fra skinnen med farger og score, løft plagg bort, sveip plagg i Speilet, fullbilde uten menylinje",
   "minNative": "1.0.0",
-  "checksum": "20349cffb9df439bc2b378aa5c8f64f520555f9cfa9e4dce2d1016f7c5ee6106",
-  "bytes": 7244291
+  "checksum": "284b8e3b6a301403c78d2b843edda92f610f90a8872e89a2ed9ac0e29adb6e52",
+  "bytes": 7249469
 }
