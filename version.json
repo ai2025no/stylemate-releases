@@ -1,8 +1,8 @@
 {
-  "version": "1.0.14",
-  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.14.zip",
-  "notes": "Hold-inne-menyen blir stående. Match og stil på hvert plagg før du tar det på. Lommer på alle sider. Nye ikoner.",
+  "version": "1.0.15",
+  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.15.zip",
+  "notes": "Sveip sideveis for antrekk, luker på venstre side, ryddigere forside og Innsikt",
   "minNative": "1.0.0",
-  "checksum": "ad655fd499288b9e1582ac062900050e1150056a393164f9a8846b07b33acdf7",
-  "bytes": 7242648
+  "checksum": "20349cffb9df439bc2b378aa5c8f64f520555f9cfa9e4dce2d1016f7c5ee6106",
+  "bytes": 7244291
 }
