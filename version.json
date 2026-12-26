@@ -1,8 +1,8 @@
 {
-  "version": "1.0.16",
-  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.16.zip",
-  "notes": "Skuffer lukkes med sveip, trykk utenfor og tilbake-knappen. Velg plagg fra skinnen med farger og score, løft plagg bort, sveip plagg i Speilet, fullbilde uten menylinje",
+  "version": "1.0.17",
+  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.17.zip",
+  "notes": "Antrekket henger nå i et ekte rom uten dukke, med nytt lyst tema. Bedre forslag for været, «Bruker dette i dag», menyer som ligger øverst, plaggbilder klippet på nytt og mange feil rettet",
   "minNative": "1.0.0",
-  "checksum": "284b8e3b6a301403c78d2b843edda92f610f90a8872e89a2ed9ac0e29adb6e52",
-  "bytes": 7249469
+  "checksum": "a58bed8ded97afab5ae718b6dee5500e46a76fb8afbfe49a34a1a0724d9f2d34",
+  "bytes": 7129135
 }
