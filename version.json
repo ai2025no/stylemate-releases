@@ -1,8 +1,8 @@
 {
-  "version": "1.0.17",
-  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.17.zip",
-  "notes": "Antrekket henger nå i et ekte rom uten dukke, med nytt lyst tema. Bedre forslag for været, «Bruker dette i dag», menyer som ligger øverst, plaggbilder klippet på nytt og mange feil rettet",
+  "version": "1.0.18",
+  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.18.zip",
+  "notes": "Klærne på deg: legg inn bilde av deg selv eller velg en testperson, trykk «Kle på antrekket» og se det forfra, fra siden og bakfra. Karakterer på antrekket og forslag til hva du kan bytte eller legge til",
   "minNative": "1.0.0",
-  "checksum": "a58bed8ded97afab5ae718b6dee5500e46a76fb8afbfe49a34a1a0724d9f2d34",
-  "bytes": 7129135
+  "checksum": "b6d438111aaf193dcdb4d083a35e57d06176e558598ab0428dd1db48e6a9052c",
+  "bytes": 7265265
 }
