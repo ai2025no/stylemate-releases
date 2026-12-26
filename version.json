@@ -1,8 +1,8 @@
 {
-  "version": "1.0.18",
-  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.18.zip",
-  "notes": "Klærne på deg: legg inn bilde av deg selv eller velg en testperson, trykk «Kle på antrekket» og se det forfra, fra siden og bakfra. Karakterer på antrekket og forslag til hva du kan bytte eller legge til",
+  "version": "1.0.19",
+  "url": "https://raw.githubusercontent.com/ai2025no/stylemate-releases/main/bundle-1.0.19.zip",
+  "notes": "Hold og dra: løft plagg av figuren, ta dem på fra velgeren, legg dem i vask eller flytt antrekket til en annen dag. Fotografert rom, ni nye plagg og riktigere råd.",
   "minNative": "1.0.0",
-  "checksum": "b6d438111aaf193dcdb4d083a35e57d06176e558598ab0428dd1db48e6a9052c",
-  "bytes": 7265265
+  "checksum": "46949bcfdf054d5fafcf06a841f70ed743760af9836e1b5ad88e7ff7abab6598",
+  "bytes": 7845346
 }
